@@ -1,0 +1,1615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+    <style>
+    *{
+        box-sizing: border-box;
+        margin: 0;
+        padding:0;
+    }
+    html{
+        scroll-behavior: smooth;
+    }
+        .background{
+            width: 100%;
+            height: 4187px;
+            border: 2px solid black;
+        }
+            #page1{
+                width:100%;
+                height: 580px;
+                background-image: url("portfoliobackground.jpg.jpg"); 
+                background-repeat: no-repeat;
+                background-size: cover;
+                padding: 10px;
+            }
+            #page1 a{
+                text-decoration: none;
+            }
+                .q1{
+                    width:100%;
+                    height: 100px;
+                    position: fixed;
+                    background-color: rgb(0, 0, 0);
+                    margin-top: -20px;
+                    margin-left: -10px;
+                    z-index: 1000;
+                }
+                .logo1{
+                    width: 70px;
+                    height: 70px;
+                    margin-left: 40px;
+                    margin-top: 20px;
+                    background-image: url("123.jpg.svg");
+                    background-repeat: no-repeat;
+                    background-size: cover;
+                    filter: drop-shadow(8px 10px 8px blue) ;  
+                }
+                .name{
+                    width: 300px;
+                    height: 70px;
+                    margin-top: -55px;
+                    margin-left: 120px;
+                    color: white;
+                    font-size: 30px;
+                }
+                ul{  
+                    color: white;
+                    text-align: center;
+                    height: 50px;
+                    border-radius: 20px;
+                    width: 830px;
+                    margin-left: 450px;
+                    margin-top: -75px;
+                }
+
+                    ul li{
+                        display: inline-block;
+                        font-size: 20px;
+                        padding-top: 8px;
+                        padding-left: 30px;
+                        align-items: center;
+                    }
+                        li:hover{
+                            background-color: lightblue;
+                            border-radius: 10px;
+                            color: black;
+                            margin-top: 2px;
+                            padding: 10px;
+                            transition: 0.5s;
+                        }
+                .a{
+                    width: 180px;
+                    height: 30px;
+                    border: 2px solid blue;
+                    border-radius: 20px;
+                    margin-left: 120px;
+                    margin-top: 130px;
+                    color: white;
+                    padding-left: 20px;
+                    line-height: 23px;
+                    background-color: blueviolet;
+                    filter: drop-shadow(8px 10px 8px blue) ; 
+                }
+                .b{
+                    width: 140px;
+                    height: 50px;
+                    margin-left: 120px;
+                    margin-top: 20px;
+                    color: white;
+                    font-size: 40px;
+                }
+                    .b1{
+                        width: 360px;
+                        height: 50px;
+                        margin-left: 260px;
+                        margin-top: -50px;
+                        color: grey;
+                        font-size: 40px;
+                    }
+                .c{
+                    width: 500px;
+                    height: 50px;
+                    margin-left: 120px;
+                    font-size: 40px;
+                    color: white;
+                }
+                .d{
+                    width: 500px;
+                    height: 50px;
+                    margin-left: 120px;
+                    font-size: 40px;
+                    margin-top: -5px;
+                    color: grey;
+                }
+                    .d1{
+                        width: 30px;
+                        height: 50px;
+                        margin-left: 390px;
+                        font-size: 40px;
+                        color: white;
+                        margin-top: -51px;
+                    }
+                .e{
+                    width: 500px;
+                    height: 50px;
+                    margin-left: 120px;
+                    font-size: 20px;
+                    color: white;
+                    margin-top: 20px;
+                }
+                .f{
+                    width: 220px;
+                    height: 50px;
+                    border: 2px solid blue;
+                    margin-left: 120px;
+                    margin-top: 40px;
+                    border-radius: 10px;
+                    color: white;
+                    font-size: 20px;
+                    padding: 25px;
+                    line-height: 5px;
+                    background-color: blueviolet;
+                    filter: drop-shadow(8px 6px 8px blue) ; 
+                    transition: 0.5s;
+                }
+                    .f:hover{
+                        transform: translateY(-5px);
+                        box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+                    }
+                    .f1{
+                        width: 220px;
+                        height: 48px;
+                        border: 2px solid white;
+                        margin-left: 360px;
+                        margin-top: -54px;
+                        border-radius: 10px;
+                        color: white;
+                        font-size: 20px;
+                        padding: 24px;
+                        line-height: 1px;
+                        transition: 0.5s;
+                    }
+                        .f1:hover{
+                            transform: translateY(-5px);
+                            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+                        }
+                    .f2{
+                        width: 50px;
+                        height: 50px;
+                        border: 2px solid white;
+                        border-radius: 50%;
+                        margin-left: 120px;
+                        margin-top: 17px;
+                        padding: 8px;
+                        line-height: 30px;
+                        font-size: 30px;
+                        transition: 0.5s;
+                    }
+                        .f2:hover{
+                            transform: translateY(-5px);
+                            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+                        }
+                    .f3{
+                        width: 50px;
+                        height: 50px;
+                        border: 2px solid white;
+                        border-radius: 50%;
+                        margin-left: 200px;
+                        margin-top: -50px;
+                        padding: 9px;
+                        line-height: 30px;
+                        font-size: 30px;
+                        transition: 0.5s;
+                    }
+                        .f3:hover{
+                            transform: translateX(-5px);
+                            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+                        }
+                    .f4{
+                        width: 50px;
+                        height: 50px;
+                        border: 2px solid white;
+                        border-radius: 50%;
+                        margin-left: 280px;
+                        margin-top: -50px;
+                        padding: 9px;
+                        line-height: 30px;
+                        font-size: 30px;
+                        transition: 0.5s;
+                    }
+                    .f4:hover{
+                            transform: translateY(-5px);
+                            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+                        }
+                    .f5{
+                        width: 50px;
+                        height: 50px;
+                        border: 2px solid white;
+                        border-radius: 50%;
+                        margin-left: 360px;
+                        margin-top: -50px;
+                        padding: 9px;
+                        line-height: 30px;
+                        font-size: 30px;
+                        transition: 0.5s;
+                    }
+                        .f5:hover{
+                            transform: translateX(-5px);
+                            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+                        }
+                    .f6{
+                        width: 350px;
+                        height: 350px;
+                        border: 2px solid blueviolet;
+                        border-radius: 100%;
+                        margin-left: 800px;
+                        margin-top: -450px;
+                        background-image: url("1122.jpg");
+                        background-repeat: no-repeat;
+                        background-size: cover;
+                        filter: drop-shadow(10px 20px 10px black) ;
+                    }
+                    .f7{
+                        width: 300px;
+                        height: 300px; 
+                        border-radius: 170px;
+                        margin-left: 825px;
+                        margin-top: -325px;
+                        background-image: url("1111.jpg.jpeg");
+                        background-repeat: no-repeat;
+                        background-size: cover;
+                        padding-right: 50px ;
+                        filter: drop-shadow(10px 20px 10px black) ; 
+                    }
+                    .f8{
+                    width: 500px;
+                    height: 100px;
+                    border: 2px solid white;
+                    border-radius: 10px;
+                    margin-left: 729px;
+                    margin-top: 30px;
+                    position: absolute;
+                    z-index: 10; 
+                    background-color: white;
+                    filter: drop-shadow(10px 20px 10px black) ; 
+                    transition: 0.5s;
+                    }
+                        .f8:hover{
+                            transform: translateX(-5px);
+                            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+                        }
+                            .f81{
+                                    margin-top: 10px;
+                                    margin-left: 35px;
+                                    font-size: 25px;
+                                }
+                            .f82{
+                                    margin-top: 10px;
+                                    margin-left: 37px;
+                                    font-size: 15px;
+                                }
+                            .f83{
+                                    margin-left: 25px;
+                                    font-size: 15px;
+                                    color: grey;
+                                }
+                            .f84{
+                                    margin-top: -72px;
+                                    margin-left: 155px;
+                                    font-size: 20px;
+                                }
+                            .f85{
+                                    margin-top: 13px;
+                                    margin-left: 160px;
+                                    font-size: 15px;
+                                }
+                            .f86{
+                                    margin-top: px;
+                                    margin-left: 130px;
+                                    font-size: 15px;
+                                    color: grey;  
+                                }
+                            .f87{
+                                    margin-top: -70px;
+                                    margin-left: 280px;
+                                    font-size: 20px;
+                                }
+                            .f88{
+                                    margin-top: 13px;
+                                    margin-left: 280px;
+                                    font-size: 15px;
+                                }
+                            .f89{
+                                    margin-top: px;
+                                    margin-left: 250px;
+                                    font-size: 15px;
+                                    color: grey; 
+                                }
+                            .f90{
+                                    margin-top: -70px;
+                                    margin-left: 405px;
+                                    font-size: 20px; 
+                                }
+                            .f91{
+                                    margin-top: 13px;
+                                    margin-left: 400px;
+                                    font-size: 15px;
+                                }
+                            .f92{
+                                    margin-left: 380px;
+                                    font-size: 15px;
+                                    color: grey; 
+                                }
+    
+    
+    
+    #page2{
+        width: 100%;
+        height: 612px;
+        border: 2px solid blue;
+    }
+    .aa{
+        width: 140px;
+        height: 20px;
+        color: blue;
+        font-size: 15px;
+        margin-left: 120px;
+        margin-top: 120px;
+    }
+    .aa1{
+        width: 140px;
+        height: 40px;
+        color: black;
+        font-size: 25px;
+        margin-left: 120px;
+    }
+    hr{
+        width: 40px;
+        margin-left: 120px;
+    }
+    .aa2{
+        width: 350px;
+        height: 150px;
+        font-size: 15px;
+        color: grey;
+        margin-left: 120px;
+        margin-top: 15px;
+    }
+    .aa21{
+        width: 30px;
+        height: 30px;
+        margin-left: 120px;
+        margin-top: -35px;
+    }
+    .aa211{
+        width: 40px;
+        height: 20px;
+        color: rgb(18, 8, 28);
+        margin-left: 145px;
+        font-size: 18px;
+        margin-top: -32px;
+    }
+    .aa212{
+        width: 40px;
+        height: 20px;
+        color: rgb(80, 67, 67);
+        margin-left: 185px;
+        font-size: 18px;
+        margin-top: -19px;
+    }
+    .aa22{
+        width: 30px;
+        height: 30px;
+        margin-left: 117px;
+        margin-top: 14px;
+    }
+    .aa221{
+        width: 40px;
+        height: 20px;
+        color: rgb(18, 8, 28);
+        margin-left: 145px;
+        font-size: 18px;
+        margin-top: -32px;
+    }
+    .aa222{
+        width: 200px;
+        height: 20px;
+        color: rgb(80, 67, 67);
+        margin-left: 235px;
+        font-size: 18px;
+        margin-top: -19px;
+    }
+    .aa23{
+        width: 30px;
+        height: 30px;
+        margin-left: 119px;
+        margin-top: 14px;
+    }
+    .aa231{
+        width: 40px;
+        height: 20px;
+        color: rgb(18, 8, 28);
+        margin-left: 145px;
+        font-size: 18px;
+        margin-top: -32px;
+    }
+    .aa232{
+        width: 200px;
+        height: 20px;
+        color: rgb(80, 67, 67);
+        margin-left: 225px;
+        font-size: 18px;
+        margin-top: -20px;
+    }
+    .aa24{
+        width: 30px;
+        height: 30px;
+        margin-left: 119px;
+        margin-top: 14px;
+    }
+    .aa241{
+        width: 60px;
+        height: 20px;
+        color: rgb(18, 8, 28);
+        margin-left: 145px;
+        font-size: 18px;
+        margin-top: -32px;
+    }
+    .aa242{
+        width: 200px;
+        height: 20px;
+        color: rgb(80, 67, 67);
+        margin-left: 210px;
+        font-size: 18px;
+        margin-top: -20px;
+    }
+    .aa3{
+        width: 230px;
+        height: 50px;
+        border: 2px solid blue;
+        margin-left: 120px;
+        margin-top: 20px;
+        border-radius: 10px;
+        color: white;
+        font-size: 20px;
+        padding: 25px;
+        line-height: 5px;
+        background-color: blueviolet;
+        filter: drop-shadow(8px 6px 8px blue) ;
+    }
+    .aa3:hover{
+                            transform: translateY(-5px);
+                            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+                        }
+    .aa4{
+        width: 350px;
+        height: 350px;
+        border: 2px solid grey;
+        margin-left: 650px;
+        margin-top: -370px;
+        border-radius: 10px;
+        background-image: url("codingsetup.jpg");
+        background-repeat: no-repeat;
+        background-size: cover;
+        filter: drop-shadow(8px 6px 8px grey) ; 
+    }
+    .aa41{
+        width: 250px;
+        height:180px;
+        border: 1px solid grey;
+        border-radius: 10px;
+        margin-left: 950px;
+        margin-top: -280px;
+        background-color: white;
+        filter: drop-shadow(8px 6px 8px grey) ; 
+    }
+    .aa411{
+        margin-left: 30px;
+        font-size: 20px;
+        margin-top: 10px;
+    }
+    .aa412{
+        margin-left: 30px;
+        margin-top: 10px;
+        font-size: 20px;
+    }
+    .aa413{
+        color: rgb(15, 15, 165);
+        margin-left: 60px;
+        margin-top: -23px;
+    }
+    .aa414{
+        margin-left: 30px;
+        margin-top: 15px;
+        font-size: 20px;
+    }
+    .aa415{
+        color: rgb(15, 15, 165);
+        margin-left: 60px;
+        margin-top: -23px;
+    }
+    .aa416{
+        margin-left: 30px;
+        margin-top: 17px;
+        font-size: 20px;
+    }
+    .aa417{
+        color: rgb(15, 15, 165);
+        margin-left: 60px;
+        margin-top: -23px;
+    }
+    .aa418{
+        margin-left: 30px;
+        margin-top: 17px;
+        font-size: 20px;
+    }
+    .aa419{
+        color: rgb(15, 15, 165);
+        margin-left: 60px;
+        margin-top: -23px; 
+    }
+    
+    
+    #page3{
+        width: 100%;
+        height: 620px;
+        border: 2px solid blue;
+        background-color: whitesmoke;
+    }
+    .p1{
+        font-size: 20px;
+        color: blue;
+        margin-left: 100px;
+        margin-top: 120px;
+    }
+    .p2{
+        font-size: 30px;
+        color: black;
+        margin-left: 100px;
+        margin-top: 5px;
+    }
+    hr{
+        width: 50px;
+    }
+    .p3{
+        width: 100px;
+        height: 20px;
+        border: 1px solid blue;
+        border-radius: 10px;
+        margin-left: 180px;
+        margin-top: 30px;
+        background-color: rgb(182, 182, 210);
+        filter: drop-shadow(10px 20px 10px rgb(182, 182, 210)) ; 
+        padding: 20px;
+        line-height: 4px;
+        font-size: 20px;
+    }
+    .p31{
+        width: 10px;
+        height: 10px;
+        border: 1px solid rgb(1, 1, 66); 
+        margin-left: 300px;
+        margin-top: -25px;
+        background-color: blueviolet;
+    }
+    .p32{
+        width: 10px;
+        height: 10px;
+        border: 1px solid rgb(1, 1, 66); 
+        margin-left: 320px;
+        margin-top: -10px;
+        background-color: blueviolet;
+    }
+    .p33{
+        width: 10px;
+        height: 10px;
+        border: 1px solid rgb(1, 1, 66); 
+        margin-left: 340px;
+        margin-top: -10px;
+        background-color: blueviolet;
+    }
+    .p34{
+        width: 10px;
+        height: 10px;
+        border: 1px solid rgb(1, 1, 66); 
+        margin-left: 360px;
+        margin-top: -10px;
+        background-color: blueviolet;
+    }
+    .p35{
+        width: 10px;
+        height: 10px;
+        border: 1px solid rgb(1, 1, 66); 
+        margin-left: 380px;
+        margin-top: -10px;
+        background-color: blueviolet;
+    }
+    .p4{
+        width: 100px;
+        height: 20px;
+        border: 1px solid blue;
+        border-radius: 10px;
+        margin-left: 180px;
+        margin-top: 90px;
+        background-color: rgb(182, 182, 210);
+        filter: drop-shadow(10px 20px 10px rgb(182, 182, 210)) ; 
+        padding: 20px;
+        line-height: 4px;
+        font-size: 20px;
+    }
+    .p41{
+        width: 100px;
+        height: 20px;
+        border: 1px solid blue;
+        border-radius: 10px;
+        margin-left: 180px;
+        margin-top: 50px;
+        background-color: rgb(182, 182, 210);
+        filter: drop-shadow(10px 20px 10px rgb(182, 182, 210)) ; 
+        padding: 20px;
+        line-height: 4px;
+        font-size: 20px;
+    }
+    .p5{
+        width: 100px;
+        height: 20px;
+        border: 1px solid blue;
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 10px;
+        margin-left: 180px;  
+        margin-top: 90px;
+        background-color: rgb(182, 182, 210);
+        filter: drop-shadow(10px 20px 10px rgb(182, 182, 210)) ; 
+        padding: 20px;
+        font-size: 20px;
+    }
+    .p36{
+        width: 10px;
+        height: 10px;
+        border: 1px solid rgb(1, 1, 66); 
+        margin-left: 380px;
+        margin-top: -10px;
+    }
+    .p6{
+        width: 120px;
+        height: 20px;
+        border: 1px solid blue;
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 10px;
+        margin-left: 690px;  
+        margin-top: -260px;
+        background-color: rgb(182, 182, 210);
+        filter: drop-shadow(10px 20px 10px rgb(182, 182, 210)) ;
+        padding: 20px;
+        font-size: 20px;  
+    }
+    .p61{
+        width: 10px;
+        height: 10px;
+        border: 1px solid rgb(1, 1, 66); 
+        margin-left: 830px;
+        margin-top: -25px;
+        background-color: blueviolet;
+    }
+    .p62{
+        width: 10px;
+        height: 10px;
+        border: 1px solid rgb(1, 1, 66); 
+        margin-left: 847px;
+        margin-top: -10px;
+        background-color: blueviolet;
+    }
+    .p63{
+        width: 10px;
+        height: 10px;
+        border: 1px solid rgb(1, 1, 66); 
+        margin-left: 865px;
+        margin-top: -10px;
+        background-color: blueviolet;
+    }
+    .p64{
+        width: 10px;
+        height: 10px;
+        border: 1px solid rgb(1, 1, 66); 
+        margin-left: 884px;
+        margin-top: -10px;
+    }
+    .p65{
+        width: 10px;
+        height: 10px;
+        border: 1px solid rgb(1, 1, 66); 
+        margin-left: 902px;
+        margin-top: -10px;
+    }
+    .p7{
+        width: 120px;
+        height: 20px;
+        border: 1px solid blue;
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 10px;
+        margin-left: 690px;  
+        margin-top: 87px;
+        background-color: rgb(182, 182, 210);
+        filter: drop-shadow(10px 20px 10px rgb(182, 182, 210)) ; 
+        padding: 20px;
+        font-size: 20px;
+    }
+    .p66{
+        width: 10px;
+        height: 10px;
+        border: 1px solid rgb(1, 1, 66); 
+        margin-left: 847px;
+        margin-top: -10px;
+    }
+    .p67{
+        width: 10px;
+        height: 10px;
+        border: 1px solid rgb(1, 1, 66); 
+        margin-left: 865px;
+        margin-top: -10px;
+    }
+    .p68{
+        width: 10px;
+        height: 10px;
+        border: 1px solid rgb(1, 1, 66); 
+        margin-left: 884px;
+        margin-top: -10px;
+    }
+    .p69{
+        width: 10px;
+        height: 10px;
+        border: 1px solid rgb(1, 1, 66); 
+        margin-left: 902px;
+        margin-top: -10px;
+    }
+    .p8{
+        width: 120px;
+        height: 20px;
+        border: 1px solid blue;
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 10px;
+        margin-left: 690px;  
+        margin-top: 87px;
+        background-color: rgb(182, 182, 210);
+        filter: drop-shadow(10px 20px 10px rgb(182, 182, 210)) ; 
+        padding: 20px;
+        font-size: 20px;
+    }
+    
+    
+    #page4{
+        width: 100%;
+        height: 615px;
+        border: 2px solid blue;
+    }
+    .g{
+        margin-left: 100px;
+        margin-top: 120px;
+        font-size: 20px;
+        color: blue;
+    }
+    .g1{
+        margin-left: 100px;
+        margin-top: 3px;
+        font-size: 30px;
+    }
+    .g2{
+        margin-left: 220px;
+        margin-top: -35px;
+        font-size: 30px;
+        color: rgb(147, 128, 165);
+    }
+    .project1{
+        width:630px;
+        height: 300px;
+        border: 2px solid black;
+        border-radius: 20px;
+        margin-left: 200px;
+        margin-top: 10px;
+        background-image: url("project2008.jpg.png");
+        background-repeat: no-repeat;
+        background-size: cover;
+        position: absolute;
+        filter: drop-shadow(10px 20px 10px rgb(182, 182, 210)) ; 
+    }
+    .project1:hover{
+        z-index: 10;
+    }
+    .project11{
+        width: 150px;
+        height: 100px;
+        border: 2px solid black;
+        border-radius: 10px;
+        margin-top: 315px;
+        margin-left: 10px;
+        font-size: 20px;
+        padding: 5px;
+        background-color: rgba(128, 128, 128, 0.208);
+        filter: drop-shadow(10px 20px 10px grey) ;  
+    }
+    .ppp1{
+        font-size: 15px;
+        color: green;
+        margin-top: -20px;
+        margin-left: 25px;
+        width:130px;
+    }
+    .ppp2{
+        font-size: 15px;
+        color: black;
+        margin-top: 10px;
+        margin-left: 15px; 
+        width: 120px;  
+    }
+    .project2{
+        width:630px;
+        height: 300px;
+        border: 2px solid black;
+        border-radius: 20px;
+        margin-left: 350px;
+        margin-top: 10px;  
+        background-image: url("project2009.jpg.png");
+        background-repeat: no-repeat;
+        background-size: cover;
+        position: absolute;
+        filter: drop-shadow(10px 20px 10px rgb(182, 182, 210)) ; 
+    }
+    .project2:hover{
+            z-index: 8;
+    }
+    .project22{
+        width: 150px;
+        height: 100px;
+        border: 2px solid black;
+        border-radius: 10px;
+        margin-top: 315px;
+        margin-left: 20px;
+        font-size: 20px;
+        padding: 5px;
+        background-color: rgba(128, 128, 128, 0.208);
+        filter: drop-shadow(10px 20px 10px grey) ; 
+    }
+    .ppp3{
+        font-size:15px;
+        color: green;
+        margin-top: -20px;
+        margin-left: 30px;
+        width: 100px;
+    }
+    .ppp4{
+        font-size: 15px;
+        color: black;
+        margin-top: 10px;
+        margin-left: 20px; 
+        width: 120px;   
+    }
+    .project3{
+        width:630px;
+        height: 300px;
+        border: 2px solid black;
+        border-radius: 20px;
+        margin-left: 500px;
+        margin-top: 10px; 
+        background-image: url("project2010.jpg.png");
+        background-repeat: no-repeat;
+        background-size: cover;
+        position: absolute;
+        filter: drop-shadow(10px 20px 10px rgb(182, 182, 210)) ; 
+    }
+    .project3:hover{
+        z-index: 6;
+    }
+    .project33{
+        width: 150px;
+        height: 100px;
+        border: 2px solid black;
+        border-radius: 10px;
+        margin-top: 315px;
+        margin-left: 30px;
+        font-size: 20px;
+        padding: 5px;
+        background-color: rgba(128, 128, 128, 0.208);
+        filter: drop-shadow(10px 20px 10px grey) ; 
+    }
+    .ppp5{
+        font-size:15px;
+        color: green;
+        margin-top: -20px;
+        margin-left: 25px;
+        width: 110px;
+    }
+    .ppp6{
+        font-size: 15px;
+        color: black;
+        margin-top: 10px;
+        margin-left: 20px; 
+        width: 120px;  
+    }
+    .project4{
+        width:630px;
+        height: 300px;
+        border: 2px solid black;
+        border-radius: 20px;
+        margin-left: 650px;
+        margin-top: 10px; 
+        background-image: url("project2011.jppg.png");
+        background-repeat: no-repeat;
+        background-size: cover; 
+        position: absolute;
+        filter: drop-shadow(10px 20px 10px rgb(182, 182, 210)) ; 
+    } 
+    .project4:hover{
+            z-index: 6;
+    }
+    .project44{
+        width: 150px;
+        height: 100px;
+        border: 2px solid black;
+        border-radius: 10px;
+        margin-top: 315px;
+        margin-left: 40px;
+        font-size: 22px;
+        padding: 2px;
+        background-color: rgba(128, 128, 128, 0.208);
+        filter: drop-shadow(10px 20px 10px grey) ; 
+    }
+    .ppp7{
+        font-size:15px;
+        color: green;
+        margin-top: -20px;
+        margin-left: 30px;
+        width: 110px;
+    }
+    .ppp8{
+        font-size: 15px;
+        color: black;
+        margin-top: 10px;
+        margin-left: 20px; 
+        width: 120px; 
+    }
+
+    #page5{
+        width: 100%;
+        height: 615px;
+        border: 2px solid blue;
+    }
+    .x1{
+        margin-left: 100px;
+        margin-top: 100px;
+        font-size: 20px;
+        color: blue; 
+    }
+    .x2{
+        margin-left: 100px;
+        margin-top: 0px;
+        font-size: 30px;
+        color: black;
+    }
+    .service1{
+        width: 200px;
+        height: 200px;
+        border: 2px solid black;
+        border-radius: 10px;
+        margin-top: 20px;
+        margin-left: 180px;
+        font-size: 30px;
+        padding: 20px;
+        background-color: rgba(128, 128, 128, 0.247);
+        filter: drop-shadow(10px 20px 20px rgb(22, 20, 20)) ; 
+        transition: 0.5s;
+    }
+    .service1:hover{
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+    .pp1{
+        font-size: 20px;
+        color: blueviolet;
+        margin-left: 40px;
+        margin-top: -30px;
+    }
+    .pp2{
+        font-size: 15px;
+        text-align: center;
+        margin-top: 20px;
+        margin-left: -10px;
+    }
+    .o1{
+        width: 150px;
+        height: 30px;
+        border: 2px solid red;
+        border-radius: 10px;
+        margin-top: -40px;
+        margin-left: 200px;
+        font-size: 17px;
+        color: rgb(187, 61, 61);
+        background-color: rgba(255, 0, 0, 0.249);
+        text-align: center;
+        line-height: 25px;
+    }
+    .service2{
+        width: 200px;
+        height: 200px;
+        border: 2px solid black;
+        border-radius: 10px;
+        margin-top: -192px;
+        margin-left: 570px;
+        font-size: 30px;
+        padding: 20px;
+        background-color: rgba(128, 128, 128, 0.247);
+        filter: drop-shadow(10px 20px 20px rgb(22, 20, 20)) ; 
+        transition: 0.5s;
+    }
+    .service2:hover{
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+    .pp3{
+        font-size: 20px;
+        color: blueviolet;
+        margin-left: 40px;
+        margin-top: -30px;
+    }
+    .pp4{
+        font-size: 17px;
+        text-align: center;
+        margin-top: 20px;
+        margin-left: -10px; 
+    }
+    .o2{
+        width: 150px;
+        height: 30px;
+        border: 2px solid red;
+        border-radius: 10px;
+        margin-top: -40px;
+        margin-left: 590px;
+        font-size: 17px;
+        color: rgb(187, 61, 61);
+        background-color: rgba(255, 0, 0, 0.249);
+        text-align: center;
+        line-height: 25px;
+    }
+    .service3{
+        width: 200px;
+        height: 200px;
+        border: 2px solid black;
+        border-radius: 10px;
+        margin-top: -187px;
+        margin-left: 970px;
+        font-size: 30px;
+        padding: 20px;
+        background-color: rgba(128, 128, 128, 0.247);
+        filter: drop-shadow(10px 20px 20px rgb(22, 20, 20));
+        transition: 0.5s;
+    }
+    .service3:hover{
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+    .pp5{
+        font-size: 20px;
+        color: blueviolet;
+        margin-left: 40px;
+        margin-top: -30px;
+    }
+    .pp6{
+        font-size: 17px;
+        text-align: center;
+        margin-top: 20px;
+        margin-left: -10px; 
+    }
+    .o3{
+        width: 150px;
+        height: 30px;
+        border: 2px solid red;
+        border-radius: 10px;
+        margin-top: -40px;
+        margin-left: 990px;
+        font-size: 17px;
+        color: rgb(187, 61, 61);
+        background-color: rgba(255, 0, 0, 0.249);
+        text-align: center;
+        line-height: 25px;
+    }
+    .service4{
+        width: 200px;
+        height: 200px;
+        border: 2px solid black;
+        border-radius: 10px;
+        margin-top: 30px;
+        margin-left: 180px;
+        font-size: 30px;
+        padding: 20px;
+        background-color: rgba(128, 128, 128, 0.247);
+        filter: drop-shadow(10px 20px 20px rgb(22, 20, 20));
+        transition: 0.5s;
+    }
+    .service4:hover{
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+    .pp7{
+        font-size: 20px;
+        color: blueviolet;
+        margin-left: 40px;
+        margin-top: -37px;
+    }
+    .pp8{
+        font-size: 17px;
+        text-align: center;
+        margin-top: 10px;
+        margin-left: -10px; 
+    }
+    .o4{
+        width: 150px;
+        height: 30px;
+        border: 2px solid red;
+        border-radius: 10px;
+        margin-top: -40px;
+        margin-left: 200px;
+        font-size: 17px;
+        color: rgb(187, 61, 61);
+        background-color: rgba(255, 0, 0, 0.249);
+        text-align: center;
+        line-height: 25px;
+    }
+    .service5{
+        width: 200px;
+        height: 200px;
+        border: 2px solid black;
+        border-radius: 10px;
+        margin-top: -190px;
+        margin-left: 570px;
+        font-size: 30px;
+        padding: 20px;
+        background-color: rgba(128, 128, 128, 0.247);
+        filter: drop-shadow(10px 20px 20px rgb(22, 20, 20));
+        transition: 0.5s;
+    }
+    .service5:hover{
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+    .pp9{
+        font-size: 20px;
+        color: blueviolet;
+        margin-left: 40px;
+        margin-top: -30px;
+    }
+    .pp10{
+        font-size: 17px;
+        text-align: center;
+        margin-top: 20px;
+        margin-left: -10px; 
+    }
+    .o5{
+        width: 150px;
+        height: 30px;
+        border: 2px solid red;
+        border-radius: 10px;
+        margin-top: -40px;
+        margin-left: 590px;
+        font-size: 17px;
+        color: rgb(187, 61, 61);
+        background-color: rgba(255, 0, 0, 0.249);
+        text-align: center;
+        line-height: 25px;
+    }
+    .service6{
+        width: 200px;
+        height: 200px;
+        border: 2px solid black;
+        border-radius: 10px;
+        margin-top: -190px;
+        margin-left: 970px;
+        font-size: 30px;
+        padding: 20px;
+        background-color: rgba(128, 128, 128, 0.247);
+        filter: drop-shadow(10px 20px 20px rgb(22, 20, 20));
+        transition: 0.5s;
+    }
+    .service6:hover{
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+    .pp11{
+        font-size: 20px;
+        color: blueviolet;
+        margin-left: 40px;
+        margin-top: -30px;
+    }
+    .pp12{
+       font-size: 17px;
+        text-align: center;
+        margin-top: 20px;
+        margin-left: -10px;  
+    }
+    .o6{
+         width: 150px;
+        height: 30px;
+        border: 2px solid red;
+        border-radius: 10px;
+        margin-top: -40px;
+        margin-left: 990px;
+        font-size: 17px;
+        color: rgb(187, 61, 61);
+        background-color: rgba(255, 0, 0, 0.249);
+        text-align: center;
+        line-height: 25px;
+    }
+    
+    
+    #page6{
+        width: 100%;
+        height: 615px;
+        border-top: 2px solid blue;
+        border-left: 2px solid blue;
+        border-right: 2px solid blue;
+        
+    }
+    .v1{
+        margin-left: 100px;
+        margin-top: 110px;
+        font-size: 20px;
+        color: blue; 
+    }
+    .v2{
+        margin-left: 100px;
+        margin-top: 0px;
+        font-size: 30px;
+        color: black;
+    }
+    .v3{
+        width: 730px;
+        height: 400px;
+        border: 2px solid black;
+        border-radius: 20px;
+        margin-left: 400px;
+        background-image: url("certificate2008.jpg.png");
+        background-repeat: no-repeat;
+        background-size: cover;
+        filter: drop-shadow(10px 20px 20px brown);
+    }
+
+
+    #page7{
+        width: 100%;
+        height: 530px;
+        border: 2px solid blue;
+        background-image: url("portfoliobackground.jpg.jpg");
+        background-repeat: no-repeat;
+        background-size: cover; 
+        filter: blur(px); 
+    }
+    .k1{
+        width: 350px;
+        font-size: 50px;
+        margin-left: 120px;
+        margin-top: 40px; 
+        color: blue;
+    }
+    hr{
+        margin-left: 190px;
+        width: 100px;
+    }
+    .k2{
+        width: 500px;
+        font-size: 30px;
+        margin-left: 120px;
+        margin-top: 10px; 
+        color: blueviolet;
+    }
+    .k3{
+        width: 380px;
+        font-size: 20px;
+        margin-left: 120px;
+        margin-top: 40px; 
+        color: white;
+    }
+    .k4{
+        width: 450px;
+        font-size: 15px;
+        margin-left: 120px;
+        margin-top: 60px; 
+        color: whitesmoke;
+    }
+    .k5{
+        width: 220px;
+        height: 50px;
+        border: 2px solid blue;
+        margin-left: 120px;
+        margin-top: 40px;
+        border-radius: 10px;
+        color: white;
+        font-size: 20px;
+        text-align: center;
+        line-height: 45px;
+        background-color: blueviolet;
+        filter: drop-shadow(8px 6px 8px blue) ; 
+    }
+    .k5:hover{
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+    .k6{
+        width: 450px;
+        font-size: 20px;
+        margin-left: 730px;
+        margin-top: -380px; 
+        color: black;
+    }
+    .k77{
+        font-size: 20px;
+        color: white;
+        margin-left: 760px;
+        margin-top: -25px;
+    }
+    .k7{
+       font-size: 20px;
+       margin-left: 730px;
+       margin-top: 20px; 
+    }
+    .k8{
+        border: 2px solid  black;
+        border-radius: 20px;
+        width: 304px;
+        margin-left: 700px;
+        margin-top: 150px;
+        filter: drop-shadow(10px 10px 20px grey);
+    }
+    .k9{
+       font-size: 15px;
+       margin-left: 590px;
+       margin-top: 90px;
+    }
+    .k10{
+        width: 450px;
+        font-size: 15px;
+        margin-left: 610px;
+        margin-top: -17px; 
+        color: whitesmoke;
+
+    }
+    </style>
+<body>
+    <div class="background">
+        <div id="page1">
+            <div class="q1">
+                <div class="logo1"></div>
+                <div class="name">Ansh Chaudhary</div>
+                <ul>
+                    <a href="#page1"><li>Home</li></a>
+                    <a href="#page2"><li>About</li></a>
+                    <a href="#page3"><li>Skills</li></a>
+                    <a href="#page4"><li>Projects</li></a>
+                    <a href="#page5"><li>Services</li></a>
+                    <a href="#page6"><li>Certifications</li></a>
+                    <a href="#page7"><li>Contact</li></a>
+                </ul>
+            </div>
+            <div class="a">Frontend Developer</div>
+            <div class="b">Hi , I'm</div>
+            <div class="b1">Ansh Chaudhary</div>
+            <div class="c">I build modern & responsive </div>
+            <div class="d">web experiences</div>
+            <div class="d1">.</div>
+            <div class="e">I'm a passionate Frontend Developer who loves creating beautiful, user-friendly and high performance websites.</div>
+            <a href="#page4"><div class="f">View My Projects ></div></a>
+            <div class="f1">Download Resume</div>
+            <div class="f2"><i class="fa-brands fa-github" style="color: rgb(141, 144, 147)"></i></div>
+            <div class="f3"><i class="fa-brands fa-linkedin" style="color: rgb(141, 144, 147)"></i></div>
+            <div class="f4"><i class="fa-brands fa-instagram" style="color: rgb(141, 144, 147)"></i></div>
+            <div class="f5"><i class="fa-solid fa-box" style="color: rgb(141, 144, 147)"></i></div>
+            <div class="f6"></div>
+            <div class="f7"></div>
+            <div class="f8">
+                <div class="f81"><i class="fa-regular fa-file-lines" style="color: rgb(7, 86, 147);"></i></div>
+                <b><div class="f82">5+</div></b>
+                <b><div class="f83">Projects</div></b>
+                <div class="f84"><i class="fa-brands fa-dropbox" style="color: rgb(7, 86, 147);"></i></div>
+                <b><div class="f85">3+</div></b>
+                <b><div class="f86">Technologies</div></b>
+                <div class="f87"><i class="fa-solid fa-award" style="color: rgb(7, 86, 147);"></i></div>
+                <b><div class="f88">2+</div></b>
+                <b><div class="f89">Certification</div></b>
+                <div class="f90"><i class="fa-regular fa-heart" style="color: rgb(7, 86, 147);"></i></div>
+                <b><div class="f91">100%</div></b>
+                <b><div class="f92">Dedication</div></b>
+            </div>
+        </div>
+    
+    
+        <div id="page2">
+            <div class="aa">GET TO KNOW ME </div>
+            <b><div class="aa1">About me </div></b>
+            <b><hr></hr></b>
+            <div class="aa2">I am a Frontend Developer and a Computer Applications student. I enjoy building responsive, interactive and user friendly websites. I love turning ideas into real world applications.</div>
+            <div class="aa21"><i class="fa-solid fa-calendar"  style="color: rgb(7, 86, 147);"></i></div>
+            <b><div class="aa211">Age:</div></b>
+            <div class="aa212">18</div>
+            <div class="aa22"><i class="fa-solid fa-graduation-cap" style="color: rgb(7, 86, 147);"></i></i></div>
+            <b><div class="aa221">Education:</div></b>
+            <div class="aa222">B.Tech CSE (2026-2030)</div>
+            <div class="aa23"><i class="fa-solid fa-location-crosshairs" style="color: rgb(7, 86, 147);"></i></div>
+            <b><div class="aa231">Location:</div></b>
+            <div class="aa232">India</div>
+            <div class="aa24"><i class="fa-solid fa-inbox" style="color: rgb(7, 86, 147);"></i></i></div>
+            <b><div class="aa241">E-mail:</div></b>
+            <div class="aa242">ch.ansh.200810@gmail.com</div>
+            <div class="aa3">Know more about me </div>
+            <div class="aa4"></div>
+        <div class="aa41">
+            <b><div class="aa411">What I do!</div></b>
+            <div class="aa412"><i class="fa-brands fa-css3-alt" style="color: rgb(7, 86, 147);"></i></div>
+            <b><div class="aa413">Frontend Development</div></b>
+            <div class="aa414"><i class="fa-solid fa-computer" style="color: rgb(7, 86, 147);"></i></div>
+            <b><div class="aa415">Responsive Web Design</div></b>
+            <div class="aa416"><i class="fa-solid fa-code" style="color:  rgb(7, 86, 147);"></i></div>
+            <b><div class="aa417">UI/UX Implemantion</div></b>
+            <div class="aa418"><i class="fa-regular fa-cloud" style="color: rgb(7, 86, 147); "></i></div>
+            <b><div class="aa419">Clean & Modern Code </div></b>
+        </div>
+       </div>
+    
+    
+       <div id="page3">
+            <b><div class="p1">My Expertise</div></b>
+            <b><div class="p2">SKILLS</div></b>
+            <hr></hr>
+            <div class="p3">HTML</div>
+                <div class="p31"></div>
+                <div class="p32"></div>
+                <div class="p33"></div>
+                <div class="p34"></div>
+                <div class="p35"></div>
+            <div class="p4">CSS</div>
+                <div class="p31"></div>
+                <div class="p32"></div>
+                <div class="p33"></div>
+                <div class="p34"></div>
+                <div class="p35"></div>
+            <div class="p5">JavaScript</div>
+                <div class="p31"></div>
+                <div class="p32"></div>
+                <div class="p33"></div>
+                <div class="p34"></div>
+                <div class="p36"></div>
+            <div class="p6">C Lang</div>
+                <div class="p61"></div>
+                <div class="p62"></div>
+                <div class="p63"></div>
+                <div class="p64"></div>
+                <div class="p65"></div>
+            <div class="p7">GitHub</div>
+                <div class="p61"></div>
+                <div class="p66"></div>
+                <div class="p67"></div>
+                <div class="p68"></div>
+                <div class="p69"></div>
+            <div class="p8">Vs Code </div>
+                <div class="p61"></div>
+                <div class="p66"></div>
+                <div class="p67"></div>
+                <div class="p68"></div>
+                <div class="p69"></div>
+        </div>
+    
+    
+        <div id="page4">
+            <b><div class="g">My Work</div></b>
+            <b><div class="g1">Featured</div></b>
+            <b><div class="g2">Projects</div></b>
+            <hr></hr>
+            <div class="project1">
+                <div class="project11"><i class="fa-brands fa-whatsapp" style="color: rgb(3, 22, 37);"></i>
+                    <u><b><div class="ppp1">Whatsapp Clone</div></b></u>
+                    <div class="ppp2">A Real time chat application clone using HTML , CSS .</div>
+                </div>
+                </div>
+            <div class="project2">
+                <div class="project22"><i class="fa-solid fa-comment-nodes" style="color: rgb(3, 22, 37);"></i> 
+                    <u><b><div class="ppp3">ChatGpt Clone</div></b></u>
+                    <div class="ppp4">A Responsive admin Dashboard With OpenAI.</div>
+                </div>
+                </div>
+            <div class="project3">
+                <div class="project33"><i class="fa-brands fa-instagram" style="color: rgb(3, 22, 37);"></i>
+                    <u><b><div class="ppp5">Instagram Clone</div></b></u>
+                    <div class="ppp6">Instagram UI clone with responsive design.</div>
+                </div>
+            </div>
+            <div class="project4">
+                <div class="project44"><i class="fa-brands fa-cpanel" style="color: rgb(3, 22, 37);"></i>
+                    <u><b><div class="ppp7">Lime Road clone</div></u></b>
+                    <div class="ppp8">A Webiste Clone with modern Ai tools with github.</div>
+                </div>
+            </div>
+        </div>
+    
+    
+        <div id="page5">
+            <b><div class="x1">My Tech Stack</div></b>
+            <b><div class="x2">Services</div></b>
+            <hr></hr>
+            <div class="service1"><i class="fa-brands fa-css3-alt" style="color: rgb(3, 22, 37);"></i>
+                <div class="pp1">Frontend</div>
+                <div class="pp2">HTML5,CSS3,JavaScript, CSS,Bootstrap,React Js,Redux,Next.js</div>
+            </div>
+            <div class="o1">Know More</div>
+            <div class="service2"><i class="fa-brands fa-python" style="color: rgb(3, 22, 37);"></i>
+                <div class="pp3">Python</div>
+                <div class="pp4">Python,FastApi,Rest APIs,JWT,OAuth,Node.js</div>
+            </div>
+            <div class="o2">Know More</div>
+            <div class="service3"><i class="fa-solid fa-database" style="color: rgb(3, 22, 37);"></i>
+                <div class="pp5">Database</div>
+                <div class="pp6">PostgreSQL , MySQL , MonoDB , Redis</div>
+            </div>
+            <div class="o3">Know More</div>
+            <div class="service4"><i class="fa-solid fa-hexagon-nodes-bolt" style="color: rgb(3, 22, 37);"></i>
+                <div class="pp7">AI & Machine Learning</div>
+                <div class="pp8">OpenAI , LangChain , Rag , Vector DB , Promot Engineering , AI Chtaboots </div>
+            </div>
+            <div class="o4">Know More</div>
+            <div class="service5"><i class="fa-brands fa-gitlab" style="color: rgb(3, 22, 37);"></i>
+                <div class="pp9">DevOps</div>
+                <div class="pp10">Git , Github , Docker , Linux , Nginx , CUCD , Vercel , Render</div>
+            </div>
+            <div class="o5">Know More</div>
+            <div class="service6"><i class="fa-solid fa-screwdriver-wrench" style="color: rgb(3, 22, 37);"></i>
+                <div class="pp11">Tools</div>
+                <div class="pp12">Vs Code, Postman , Figma , Chrome Dev Tools , Canva</div>
+            </div>
+            <div class="o6">Know More</div>
+        </div>
+    
+    
+        <div id="page6">
+            <div class="v1">My Achievement</div>
+            <div class="v2">Certifications</div>
+            <hr></hr>
+            <div class="v3"></div>
+        </div>
+        
+        
+        <div id="page7">
+                <b><div class="k1">Let's Connect</div></b>
+                <hr></hr>
+                <div class="k2">"Let's build something great together"</div>
+                <div class="k3"> "I am always open to new projects, big ideas, or job opportunities. Reach out and let's chat."</div>
+                <div class="k4">"Like what you see? Let's talk! Send me a message and we can build something great together."</div>
+                <div class="k5">Contact Me</div>
+                <b><div class="k6">Connect with me </div></b>
+                <div class="k7"><i class="fa-solid fa-envelope-circle-check" style="color: rgb(224, 229, 234);"></i></div>
+                <div class="k77">ch.ansh.200810@gmail.com</div>
+                <div class="k7"><i class="fa-solid fa-phone" style="color: rgb(224, 229, 234);"></i></div>
+                <div class="k77">+91 9818670399</div>
+                <div class="k7"><i class="fa-brands fa-linkedin" style="color: rgb(224, 229, 234);"></i></div>
+                <div class="k77">linkedln.com/in/anshchaudhary</div>
+                <div class="k7"><i class="fa-brands fa-github" style="color: rgb(224, 229, 234);"></i></div>
+                <div class="k77">github.com/anshchaudhary</div>
+                <div class="k8"><input type="text" placeholder="Enter Your Email for connection " style="width: 300px; height: 30px; margin-left: px; background-color: white; border: none; color: white; font-size: 16px; border-radius: 20px;"></div> 
+                <div class="k9"><i class="fa-regular fa-copyright" style="color: rgb(224, 229, 234);"></i></div>
+                <div class="k10">2026 Ansh Chaudhary.All rights reserved.</div>
+        </div>
+    </div> 
+</body>
+</html>
